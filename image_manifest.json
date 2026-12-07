@@ -1,7 +1,7 @@
 {
-  "version": "1796687674",
-  "updated_at": "2026-12-08T08:54:34",
-  "count": 402,
+  "version": "1796687681",
+  "updated_at": "2026-12-08T08:54:41",
+  "count": 403,
   "base_url": "https://raw.githubusercontent.com/Jay0e/DJD_PRODUCT_IMAGES/main/products/",
   "files": {
     "1.png": {
@@ -1363,6 +1363,10 @@
     "450-1.png": {
       "sha256": "2188470bf4091d1aac279f4503f775cc028e049c82960687bf028f14012cd20d",
       "bytes": 738609
+    },
+    "450-2.png": {
+      "sha256": "1a39e45512d6f1b64f9f529d13d32c6756177c53c7ac507065f252602ea3d7d6",
+      "bytes": 958177
     },
     "450.png": {
       "sha256": "e4128e9ac4cdc7fccac598ba713672e75a19bdc4dcb8e7615144314e43f5dcf9",
