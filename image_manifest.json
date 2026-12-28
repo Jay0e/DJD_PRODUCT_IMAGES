@@ -1,7 +1,7 @@
 {
-  "version": "1798416148",
-  "updated_at": "2026-12-28T09:02:28",
-  "count": 425,
+  "version": "1798416399",
+  "updated_at": "2026-12-28T09:06:39",
+  "count": 423,
   "base_url": "https://raw.githubusercontent.com/Jay0e/DJD_PRODUCT_IMAGES/main/products/",
   "files": {
     "1.png": {
@@ -91,14 +91,6 @@
     "119.png": {
       "sha256": "54f5d3f4e1c63468e1fb7729af86962684cb985e890d92523921c56fe661d664",
       "bytes": 454686
-    },
-    "12-1.png": {
-      "sha256": "e400ed8294eebff26a8b140255da2617d30979a3d965f1aa694025bc8718dc86",
-      "bytes": 211629
-    },
-    "12-2.png": {
-      "sha256": "3779ad446ca2631a028f199bd247dbea94bcd32eb51008f18debb96a32ff94d8",
-      "bytes": 479742
     },
     "12.png": {
       "sha256": "59bff35e452d1f32e614bb37c7d6fbdf2e7fe9d295a2d60f635f5ba049003ee3",
@@ -1268,6 +1260,10 @@
       "sha256": "b2225f3a0369da13230ddc8d6da2ef2f7e9bb91116a6ef3ee1f486e3fd6d282c",
       "bytes": 129956
     },
+    "436.png": {
+      "sha256": "664dca12c1408de66d9e51497d61124abc7fec8024e1ed4e6400405dfbc30ccd",
+      "bytes": 30929
+    },
     "437.png": {
       "sha256": "1eca7719cb4330518c99c9d701f0b5ca54f26f02c85af8a7661cb9a4764722da",
       "bytes": 265007
@@ -1455,10 +1451,6 @@
     "454.png": {
       "sha256": "93abe07aa05a5085dab1ec3422c969984e08b3195ad67746ad96a96616e3fd7f",
       "bytes": 1473785
-    },
-    "455.png": {
-      "sha256": "67d35b9f6557fbc9bbe6ac27af420f7b47a923ec7ee6f8e393fd4481f9462449",
-      "bytes": 2001514
     },
     "46.png": {
       "sha256": "1e8151159e8219e6890688b5ae6d6c7af761f2673951b326115e0a8aaa5edaec",
